@@ -24,13 +24,13 @@
         "name": "WebHTV_5.6.0",
         "url": "https://5141.kstore.space/apk/leanback-armeabi_v7a-beta.apk",
         "icon": "https://5141.kstore.space/apk/mo.png",
-        "version": "墨影视_32位0025版"
+        "version": "墨影视_32位1828版"
       }, 
       {
         "name": "WebHTV_5.6.0",
         "url": "https://5141.kstore.space/apk/leanback-arm64_v8a-beta.apk",
         "icon": "https://5141.kstore.space/apk/mo.png",
-        "version": "墨影视_64位0025版"
+        "version": "墨影视_64位1828版"
       }
     ]
   },
@@ -38,28 +38,28 @@
     "name": "最新电视apk软件",
     "list": [
      {
-        "name": "Fongmi_5.8.8",
-        "url": "https://5141.kstore.space/apk/%E5%BD%B1%E8%A7%86_5.8.8_32%E4%BD%8DTV%E7%89%88.apk",
+        "name": "Fongmi_5.9.3",
+        "url": "https://5141.kstore.space/apk/%E5%BD%B1%E8%A7%86_5.9.3_32%E4%BD%8DTV%E7%89%88.apk",
         "icon": "https://5141.kstore.space/apk/OK%E5%BD%B1%E8%A7%86.png",
         "version": "Fongmi_32位版"
       },
       {
-        "name": "Fongmi_5.8.8",
-        "url": "https://5141.kstore.space/apk/%E5%BD%B1%E8%A7%86_5.8.8_64%E4%BD%8DTV%E7%89%88.apk",
+        "name": "Fongmi_5.9.3",
+        "url": "https://5141.kstore.space/apk/%E5%BD%B1%E8%A7%86_5.9.3_64%E4%BD%8DTV%E7%89%88.apk",
         "icon": "https://5141.kstore.space/apk/OK%E5%BD%B1%E8%A7%86.png",
         "version": "Fongmi_64位版"
       },
       {
-        "name": "2.1.7电视64位版",
-        "url": "https://5141.kstore.space/apk/NewBox_T2.1.7_%E7%94%B5%E8%A7%86%E7%89%8864%E4%BD%8D.apk",
+        "name": "2.2.3电视64位版",
+        "url": "https://5141.kstore.space/apk/NewBox_v2.2.3_%E7%94%B5%E8%A7%86%E7%89%88%EF%BC%8864%E4%BD%8D%EF%BC%89.apk",
         "icon": "https://5141.kstore.space/apk/NewBox.png",
         "version": "NowBox电视64位版"
       },
       {
-        "name": "2.1.7去广告版",
-        "url": "https://5141.kstore.space/apk/NewBox_M2.1.7_%E5%8E%BB%E5%B9%BF%E5%91%8A.apk",
+        "name": "2.2.3电视32位版",
+        "url": "https://5141.kstore.space/apk/NewBox_v2.2.3_%E7%94%B5%E8%A7%86%E7%89%88%EF%BC%8832%E4%BD%8D%EF%BC%89.apk",
         "icon": "https://5141.kstore.space/apk/NewBox.png",
-        "version": "NowBox去广告版"
+        "version": "NowBox电视32位版"
       },
       {
         "name": "TVBox白盒python_电视版",
@@ -118,17 +118,17 @@
         "name": "WebHTV_5.6.0",
         "url": "https://5141.kstore.space/apk/mobile-arm64_v8a-beta.apk",
         "icon": "https://5141.kstore.space/apk/mo.png",
-        "version": "墨影视_64位0025手机版"
+        "version": "墨影视_64位1828手机版"
       },
      {
-        "name": "Fongmi_5.8.8",
-        "url": "https://5141.kstore.space/apk/%E5%BD%B1%E8%A7%86_5.8.8_64%E4%BD%8D%E6%89%8B%E6%9C%BA%E7%89%88.apk",
+        "name": "Fongmi_5.9.3",
+        "url": "https://5141.kstore.space/apk/%E5%BD%B1%E8%A7%86_5.9.3_64%E4%BD%8D%E6%89%8B%E6%9C%BA%E7%89%88.apk",
         "icon": "https://5141.kstore.space/apk/OK%E5%BD%B1%E8%A7%86.png",
         "version": "Fongmi_64位手机版"
       },
       {
-        "name": "2.1.7手机版",
-        "url": "https://5141.kstore.space/apk/NewBox_M2.1.7_%E6%89%8B%E6%9C%BA%E7%89%88261104.apk",
+        "name": "2.2.3手机版",
+        "url": "https://5141.kstore.space/apk/NewBox_v2.2.3_%E6%89%8B%E6%9C%BA%E7%89%88.apk",
         "icon": "https://5141.kstore.space/apk/NewBox.png",
         "version": "NowBox手机版"
       },
@@ -179,6 +179,12 @@
         "url": "https://5141.kstore.space/apk/%E6%B2%B3%E5%8D%97%E7%94%B5%E4%BF%A1IPTV_v3.HW.1.66.apk",
         "icon": "https://5141.kstore.space/apk/%E6%B2%B3%E5%8D%97%E7%94%B5%E4%BF%A1.png",
         "version": "v3.HW.1.66版"
+      },
+      {
+        "name": "阿里TV(可回看)",
+        "url": "https://5141.kstore.space/apk/%E9%98%BF%E9%87%8CTV_1.5.0.apk",
+        "icon": "https://5141.kstore.space/apk/%E9%98%BF%E9%87%8CTV.png",
+        "version": "1.5.0版"
       },
       {
         "name": "山河TV(可回看)",
