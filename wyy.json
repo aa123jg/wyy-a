@@ -49,18 +49,6 @@
       "filterable": 1
     },
     {
-      "key": "极影",
-      "name": "🐬 极影 | 免扫4K",
-      "type": 3,
-      "api": "https://easy888.dpdns.org/js/极影.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playable": 1,
-      "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
-    },
-    {
       "key": "布布",
       "name": "🐬 布布 | 免扫4K",
       "type": 3,
@@ -75,22 +63,6 @@
         "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
         "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
         "sign": "ddtvf65f3a83d6d9ad6f"
-      }
-    },
-    {
-      "key": "大马猴影视",
-      "name": "🐬 马猴 | 免扫4K",
-      "type": 3,
-      "api": "csp_App3Q",
-      "ext": {
-        "host": "https://skykb.com",
-        "finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
-        "updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee",
-        "deviceBrand": "vivo",
-        "deviceModel": "V2309A",
-        "pkg": "com.damahou.tv",
-        "sk": "SK-woniu-thanks",
-        "ver": "1"
       }
     },
     {
@@ -114,47 +86,6 @@
       }
     },
     {
-      "key": "天堂",
-      "name": "🐬 天堂 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "电影天堂",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.dytiantang.one",
-        "host": "",
-        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
-        "version": "3.0.0.7",
-        "decrypt": "0"
-      }
-    },
-    {
-      "key": "苹果",
-      "name": "🐬 苹果 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "小苹果",
-        "commonKey": "ed5fdsgucxumegqa",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.juechufsh.android.xpg1",
-        "host": "",
-        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-        "version": "1.0.0.3",
-        "decrypt": "0"
-      }
-    },
-    {
       "key": "橘汁",
       "name": "🐬 橘汁 | 免扫4K",
       "type": 3,
@@ -162,61 +93,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "华谊",
-      "name": "🐬 华谊 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "华谊",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.lxf.sncgtzxyx",
-        "host": "",
-        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
-        "version": "6.0.0.1",
-        "decrypt": "0"
-      }
-    },
-    {
-      "key": "苹果",
-      "name": "🐬 苹果 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "小苹果",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.juechufsh.android.xpg1",
-        "host": "",
-        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-        "version": "1.0.0.3",
-        "decrypt": "0"
-      }
-    },
-    {
-      "key": "蓝鹰",
-      "name": "🐬 蓝鹰 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppQi",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "hagYExMdMkeWfemK",
-        "dataIv": "hagYExMdMkeWfemK",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
-      }
     },
     {
       "key": "蓝鸟",
@@ -247,15 +123,28 @@
       }
     },
     {
-      "key": "Easy-EmbyJS",
-      "name": "🐬 Emby | 免扫4K",
-      "type": 3,
-      "api": "https://easy888.dpdns.org/js/Emby-Easy.js",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+      "key":"AppRJ",
+      "name":"🐬 热播 | 影视",
+      "type":3,
+      "api":"csp_AppRJ",
+      "jar":"./jar/spider_eyh.jar",
+      "searchable":1,
+      "quickSearch":1,
+      "filterable":1,
+      "ext":{"url":"http://v.rbotv.cn",
+      "block":["线路二(点击切换)","CO4K"]}
+      },
+   {
+       "key":"AppDramaPingguo",
+       "name":"🐬 苹果 | 影视",
+       "type":3,
+       "api":"csp_AppDrama",
+       "jar":"./jar/spider_eyh.jar",
+       "searchable":1,
+       "quickSearch":1,
+       "filterable":1,
+       "ext":{"appName":"小苹果","commonKey":"ed5fdsgucxumegqa","publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB","dataKey":"S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==","dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E","pkg":"com.juechufsh.android.xpg1","host":"","site":"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt","version":"1.0.0.3","decrypt":"1","danmu":true,"danmu_api":"https://dm.211.li/nonay"}
+     },
     {
       "key": "八戒影视",
       "name": "🐬 八戒 | 影视",
@@ -266,41 +155,17 @@
       "changeable": 1
     },
     {
-      "key": "新影视",
-      "name": "🐬 New | 影视",
-      "type": 3,
-      "api": "https://easy888.dpdns.org/py/新影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "VIP兔",
-      "name": "🐬 VIP兔 | 影视",
-      "type": 3,
-      "api": "https://easy888.dpdns.org/py/VIP兔.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "可可影视",
-      "name": "🐬 可可 | 影视",
-      "type": 3,
-      "api": "https://easy888.dpdns.org/py/可可影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "FreeOK",
-      "name": "🐬 FreeOK | 影视",
-      "type": 3,
-      "api": "https://easy888.dpdns.org/py/FreeOK.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+       "key":"YunDuo",
+       "name":"🐬 大鹅 | 影视",
+       "type":3,
+       "api":"csp_YunDuo",
+        "jar":"./jar/spider_eyh.jar",
+       "searchable":1,
+       "quickSearch":1,
+       "filterable":1,
+       "ext":{"host":"https://323433ssdfd.top",
+       "block":["PO蓝光","CO4K","ZJ4k","NB蓝光"]}
+       },
       {
       "key": "看剧",
       "name": "🐬 看剧 | 影视",
@@ -320,12 +185,6 @@
       "api": "csp_XingChen"
     },
     {
-      "key": "飞娱影视",
-      "name": "🐬 飞娱 | 影视",
-      "type": 3,
-      "api": "csp_Feiyu"
-    },
-    {
       "key": "旺旺影视",
       "name": "🐬 旺旺 | 影视",
       "type": 3,
@@ -339,12 +198,6 @@
       "api": "csp_Duboku"
     },
     {
-      "key": "瓜子影视",
-      "name": "🐬 瓜子 | 影视",
-      "type": 3,
-      "api": "csp_Gz360"
-    },
-    {
       "key": "厂长影视",
       "name": "🐬 厂长 | 影视",
       "type": 3,
@@ -353,13 +206,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://cz01.vip"
-    },
-    {
-      "key": "金牌影视",
-      "name": "🐬 金牌 | 影视",
-      "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
     },
     {
       "key": "爱看机器人",
