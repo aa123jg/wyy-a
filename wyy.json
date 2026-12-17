@@ -122,29 +122,29 @@
         "dataIv": "1234567887654321"
       }
     },
-    {
-      "key":"AppRJ",
-      "name":"🐬 热播 | 影视",
-      "type":3,
-      "api":"csp_AppRJ",
-      "jar":"./jar/spider_eyh.jar",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1,
-      "ext":{"url":"http://v.rbotv.cn",
-      "block":["线路二(点击切换)","CO4K"]}
-      },
    {
-       "key":"AppDramaPingguo",
-       "name":"🐬 苹果 | 影视",
+       "key":"花生",
+       "name":"🐬 花生 | 影视",
        "type":3,
-       "api":"csp_AppDrama",
-       "jar":"./jar/spider_eyh.jar",
+       "api":"csp_HuashuGuard",
+       "jar":"./jar/spider_fty.jar",
+       "style":{"type":"rect","ratio":1.597},
        "searchable":1,
        "quickSearch":1,
-       "filterable":1,
-       "ext":{"appName":"小苹果","commonKey":"ed5fdsgucxumegqa","publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB","dataKey":"S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==","dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E","pkg":"com.juechufsh.android.xpg1","host":"","site":"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt","version":"1.0.0.3","decrypt":"1","danmu":true,"danmu_api":"https://dm.211.li/nonay"}
+       "changeable":1
      },
+    {
+       "key":"热播",
+       "name":"🐬 热播 | 影视",
+       "type":3,
+       "api":"csp_AppTTGuard",
+       "jar":"./jar/spider_fty.jar",
+       "timeout":10,
+       "searchable":1,
+       "quickSearch":1,
+       "changeable":1,
+       "ext":"uqGL1bNENExT7/hGxpSE5qU="
+    },
     {
       "key": "八戒影视",
       "name": "🐬 八戒 | 影视",
@@ -155,18 +155,6 @@
       "changeable": 1
     },
     {
-       "key":"YunDuo",
-       "name":"🐬 大鹅 | 影视",
-       "type":3,
-       "api":"csp_YunDuo",
-        "jar":"./jar/spider_eyh.jar",
-       "searchable":1,
-       "quickSearch":1,
-       "filterable":1,
-       "ext":{"host":"https://323433ssdfd.top",
-       "block":["PO蓝光","CO4K","ZJ4k","NB蓝光"]}
-       },
-      {
       "key": "看剧",
       "name": "🐬 看剧 | 影视",
       "type": 3,
@@ -216,6 +204,48 @@
       "quickSearch": 1,
       "filterable": 1
     },
+   {
+      "name":"🐬 韩剧 | 秒播",
+      "key":"Hxq",
+      "type":3,
+      "api":"csp_HxqAmns",
+      "jar":"./jar/spider_aw.jar",
+      "searchable":1,
+      "quickSearch":1,
+      "changeable":1
+    },
+   {
+        "name":"🐬 瓜子 | 秒播",
+        "key":"Guazi",
+        "type":3,
+        "api":"csp_GuaziAmns",
+        "jar":"./jar/spider_aw.jar",
+        "searchable":1,
+        "quickSearch":1,
+        "changeable":1,
+        "ext":"Guazi"
+    },
+    {
+        "name":"🐬 金牌 | 秒播",
+        "key":"JinPai",
+        "type":3,
+        "api":"csp_JinPaiAmns",
+        "jar":"./jar/spider_aw.jar",
+        "searchable":1,
+        "quickSearch":1,
+        "changeable":1
+     },
+    {
+        "name":"🐬冬天 | 秒播",
+        "key":"NewGrV2",
+        "type":3,
+        "api":"csp_NewGrV2Amns",
+        "jar":"./jar/spider_aw.jar",
+        "searchable":1,
+        "quickSearch":1,
+        "changeable":1,
+        "ext":"NewGrV2"
+    },
     {
       "key": "1905",
       "name": "🐬 1905 | 影视",
@@ -233,13 +263,6 @@
       "genre": "shortdrama"
     },
     {
-      "key": "河马短剧",
-      "name": "💯 河马 | 短剧",
-      "type": 3,
-      "api": "csp_ShortHema",
-      "genre": "shortdrama"
-    },
-    {
       "key": "围观短剧",
       "name": "💯 围观 | 短剧",
       "type": 3,
@@ -251,13 +274,6 @@
       "name": "💯 好看 | 短剧",
       "type": 3,
       "api": "csp_ShortHaokan",
-      "genre": "shortdrama"
-    },
-    {
-      "key": "星芽短剧",
-      "name": "💯 星芽 | 短剧",
-      "type": 3,
-      "api": "csp_ShortXingya",
       "genre": "shortdrama"
     },
     {
@@ -488,24 +504,6 @@
       }
     },
     {
-      "key": "咕咕动漫",
-      "name": "🍂 咕咕 | 动漫",
-      "type": 3,
-      "searchable": 1,
-      "api": "csp_AppGet",
-      "ext": {
-        "url": "https://www.gugu3.com",
-        "dataKey": "nKfZ8KX6JTNWRzTD",
-        "dataIv": "nKfZ8KX6JTNWRzTD"
-      }
-    },
-    {
-      "key": "赏月",
-      "name": "🍂 赏月 | 动漫",
-      "type": 3,
-      "api": "csp_AnimeTsukimi"
-    },
-    {
       "key": "稀饭",
       "name": "🍂 稀饭 | 动漫",
       "type": 3,
@@ -614,18 +612,6 @@
       }
     },
     {
-      "key": "世界听书",
-      "name": "📻 世界 | 听书",
-      "type": 3,
-      "api": "https://easy888.dpdns.org/py/世界听书.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
       "key": "堇夏听书",
       "name": "📻 堇夏 | 听书",
       "type": 3,
@@ -675,193 +661,59 @@
         "ratio": 1.618
       }
     },
-        {
-      "key": "哔哩合集",
-      "name": "🅱️ 哔哩 | 合集",
+    {
+      "name": "📚┃小学┃教育",
+      "key": "BiliXxue",
       "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
+      "api": "csp_BiliAmns",
+      "jar":"./jar/spider_aw.jar",
+      "searchable": 0,
       "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
+      "changeable": 1,
+      "ext": {
+        "json": "https://nos.netease.com/youdata-netease/public-utilUpload-4VMpA5z1erwuRYyDVSkc9T.gz",
+        "cookie": ""
+      },
       "style": {
         "type": "rect",
         "ratio": 1.433
-      },
-      "ext": {
-        "n": "哔哩合集",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       }
     },
-    {
-      "key": "哔哩视频",
-      "name": "🅱️ 哔哩 | 视频",
-      "type": 3,
-      "api": "csp_BiliYS",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "ext": {
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      }
+   {
+      "name":"📚 小学 | 教育",
+      "key":"BiliXxue","
+      type":3,
+      "api":"csp_BiliAmns",
+      "jar":"./jar/spider_aw.jar",
+      "searchable":0,
+      "quickSearch":0,
+      "changeable":1,
+      "ext":{"json":"https://nos.netease.com/youdata-netease/public-utilUpload-4VMpA5z1erwuRYyDVSkc9T.gz","cookie":""},
+      "style":{"type":"rect","ratio":1.433}
     },
-    {
-      "key": "哔哩哔哩音乐",
-      "name": "🅱️ 哔哩 | 音乐",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩音乐",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
+   {
+      "name":"📚 初中 | 教育",
+      "key":"BiliCzong",
+      "type":3,
+      "api":"csp_BiliAmns",
+      "jar":"./jar/spider_aw.jar",
+      "searchable":0,
+      "quickSearch":0,
+      "changeable":1,
+      "ext":{"json":"https://file.icve.com.cn/file_doc/281/941/466EB55404EAB8AD6EC37A5F73444B27.aowu","cookie":""},
+      "style":{"type":"rect","ratio":1.433}
     },
-    {
-      "key": "哔哩哔哩听书",
-      "name": "🅱️ 哔哩 | 听书",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩听书",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "哔哩哔哩相声",
-      "name": "🅱️ 哔哩 | 相声",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩相声",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "哔哩哔哩小品",
-      "name": "🅱️ 哔哩 | 小品",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩小品",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "哔哩哔哩戏曲",
-      "name": "🅱️ 哔哩 | 戏曲",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "n": "哔哩戏曲",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "少儿教育",
-      "name": "📚 少儿 | 知识",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://easy888.dpdns.org/json/少儿教育.json",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "小学课堂",
-      "name": "📚 小学 | 知识",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://easy888.dpdns.org/json/小学课堂.json",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "初中课堂",
-      "name": "📚 初中 | 知识",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://easy888.dpdns.org/json/初中课堂.json",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "高中课堂",
-      "name": "📚 高中 | 知识",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://easy888.dpdns.org/json/高中课堂.json",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
+   {
+      "name":"📚 高中 | 教育",
+      "key":"BiliGzong",
+      "type":3,
+      "api":"csp_BiliAmns",
+      "jar":"./jar/spider_aw.jar",
+      "searchable":0,
+      "quickSearch":0,
+      "changeable":1,
+      "ext":{"json":"https://nos.netease.com/youdata-netease/public-utilUpload-vsfDQmE86Ei5LCTWJ2X6Nv.gz","cookie":""},
+      "style":{"type":"rect","ratio":1.433}
     },
     {
       "key": "急救教学",
