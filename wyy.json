@@ -758,6 +758,7 @@
       "name": "💯 ┃七猫短剧",
       "type": 3,
       "api": "csp_ShortQimao",
+      "jar":"./jar/spider_es.jar",
       "genre": "shortdrama"
     },
     {
@@ -765,6 +766,7 @@
       "name": "💯 ┃围观短剧",
       "type": 3,
       "api": "csp_ShortWeiguan",
+      "jar":"./jar/spider_es.jar",
       "genre": "shortdrama"
     },
     {
@@ -772,6 +774,7 @@
       "name": "💯 ┃好看短剧",
       "type": 3,
       "api": "csp_ShortHaokan",
+      "jar":"./jar/spider_es.jar",
       "genre": "shortdrama"
     },
     {
@@ -779,6 +782,7 @@
       "name": "💯 ┃果果短剧",
       "type": 3,
       "api": "csp_XBPQ",
+      "jar":"./jar/spider_es.jar",
       "ext": {
         "请求头": "User-Agent$MOBILE_UA",
         "编码": "UTF-8",
