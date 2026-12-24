@@ -9,7 +9,7 @@
         "version": "努力进步"
       },
       {
-        "name": "9月22日更新",
+        "name": "12月22日更新",
         "url": "",
         "icon": "https://5141.kstore.space/apk/logo.gif",
         "version": "软件已更新"
@@ -31,6 +31,12 @@
         "url": "https://5141.kstore.space/apk/leanback-arm64_v8a-beta.apk",
         "icon": "https://5141.kstore.space/apk/mo.png",
         "version": "墨影视_64位1828版"
+      },
+      {
+        "name": "CatTV_1.4.2版",
+        "url": "https://5141.kstore.space/apk/CatTV_1.4.2-TV-v239.apk",
+        "icon": "https://5141.kstore.space/apk/cattv.png",
+        "version": "CatTV版"
       }
     ]
   },
@@ -102,13 +108,8 @@
         "url": "https://5141.kstore.space/apk/OK%E5%BD%B1%E8%A7%86_5.1.3_clone.apk",
         "icon": "https://5141.kstore.space/apk/OK%E5%BD%B1%E8%A7%86.png",
         "version": "OK影视水晶魔改版"
-      },
-     {
-        "name": "CatTV版",
-        "url": "https://5141.kstore.space/apk/CatTV_1.4.1-TV-v210.apk",
-        "icon": "https://5141.kstore.space/apk/cattv.png",
-        "version": "CatTV_1.4.1版"
       }
+
     ]
   },
   {
