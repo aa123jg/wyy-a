@@ -31,6 +31,12 @@
         "url": "https://5141.kstore.space/apk/leanback-arm64_v8a-beta.apk",
         "icon": "https://5141.kstore.space/apk/mo.png",
         "version": "墨影视_64位1828版"
+      },
+      {
+        "name": "CatTV_1.4.2版",
+        "url": "https://5141.kstore.space/apk/CatTV_1.4.2-TV-v239.apk",
+        "icon": "https://5141.kstore.space/apk/cattv.png",
+        "version": "CatTV版"
       }
     ]
   },
@@ -103,11 +109,17 @@
         "icon": "https://5141.kstore.space/apk/OK%E5%BD%B1%E8%A7%86.png",
         "version": "OK影视水晶魔改版"
       },
-     {
-        "name": "CatTV_1.4.2版",
-        "url": "https://5141.kstore.space/apk/CatTV_1.4.2-TV-v239.apk",
-        "icon": "https://5141.kstore.space/apk/cattv.png",
-        "version": "CatTV版"
+      {
+        "name": "32位1.7.7TV版",
+        "url": "https://5141.kstore.space/apk/GoodBoy-TV-v1.7.7-32.apk",
+        "icon": "https://5141.kstore.space/apk/GoodBoy.png",
+        "version": "GoodBoyTV版"
+      },
+      {
+        "name": "32位1.7.7TV版",
+        "url": "https://5141.kstore.space/apk/GoodBoy-TV-v1.7.7-64.apk",
+        "icon": "https://5141.kstore.space/apk/GoodBoy.png",
+        "version": "GoodBoyTV版"
       }
     ]
   },
@@ -131,6 +143,12 @@
         "url": "https://5141.kstore.space/apk/NewBox_v2.2.9_%E6%89%8B%E6%9C%BA%E7%89%88.apk",
         "icon": "https://5141.kstore.space/apk/NewBox.png",
         "version": "NowBox手机版"
+      },
+      {
+        "name": "1.7.7手机版",
+        "url": "https://5141.kstore.space/apk/GoodBoy-mobile-v1.7.7.apk",
+        "icon": "https://5141.kstore.space/apk/GoodBoy.png",
+        "version": "GoodBoy手机版"
       },
      {
         "name": "64位5.1.3版",
