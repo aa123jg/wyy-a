@@ -22,15 +22,15 @@
        
        {
         "name": "WebHTV_5.6.0",
-        "url": "https://5141.kstore.space/apk/leanback-armeabi_v7a-beta.apk",
+        "url": "https://5141.kstore.space/apk/leanback-armeabi_v7a.apk",
         "icon": "https://5141.kstore.space/apk/mo.png",
-        "version": "墨影视_32位1828版"
+        "version": "墨影视_32位1028版"
       }, 
       {
         "name": "WebHTV_5.6.0",
-        "url": "https://5141.kstore.space/apk/leanback-arm64_v8a-beta.apk",
+        "url": "https://5141.kstore.space/apk/leanback-arm64_v8a.apk",
         "icon": "https://5141.kstore.space/apk/mo.png",
-        "version": "墨影视_64位1828版"
+        "version": "墨影视_64位1028版"
       },
       {
         "name": "CatTV_1.4.2版",
@@ -56,14 +56,14 @@
         "version": "Fongmi_64位版"
       },
       {
-        "name": "2.2.9电视64位版",
-        "url": "https://5141.kstore.space/apk/NewBox%E7%94%B5%E8%A7%86%E7%89%88_2.2.9%EF%BC%8864%E4%BD%8D%EF%BC%89.apk",
+        "name": "2.3.0电视64位版",
+        "url": "https://5141.kstore.space/apk/NewBox_2.3.0_%E7%94%B5%E8%A7%86%E7%89%88%EF%BC%8864%E4%BD%8D%EF%BC%89158.apk",
         "icon": "https://5141.kstore.space/apk/NewBox.png",
         "version": "NowBox电视64位版"
       },
       {
-        "name": "2.2.9电视32位版",
-        "url": "https://5141.kstore.space/apk/NewBox%E7%94%B5%E8%A7%86%E7%89%88_2.2.9%EF%BC%8832%E4%BD%8D%EF%BC%89.apk",
+        "name": "2.3.0电视32位版",
+        "url": "https://5141.kstore.space/apk/NewBox_2.3.0_%E7%94%B5%E8%A7%86%E7%89%88%EF%BC%8832%E4%BD%8D%EF%BC%89.apk",
         "icon": "https://5141.kstore.space/apk/NewBox.png",
         "version": "NowBox电视32位版"
       },
@@ -128,9 +128,9 @@
     "list": [
      {
         "name": "WebHTV_5.6.0",
-        "url": "https://5141.kstore.space/apk/mobile-arm64_v8a-beta.apk",
+        "url": "https://5141.kstore.space/apk/mobile-arm64_v8a.apk",
         "icon": "https://5141.kstore.space/apk/mo.png",
-        "version": "墨影视_64位1828手机版"
+        "version": "墨影视_64位1028手机版"
       },
       {
         "name": "CatTV_1.4.6版",
@@ -151,8 +151,8 @@
         "version": "Fongmi_64位手机版"
       },
       {
-        "name": "2.2.9手机版",
-        "url": "https://5141.kstore.space/apk/NewBox_v2.2.9_%E6%89%8B%E6%9C%BA%E7%89%88.apk",
+        "name": "2.3.0手机版",
+        "url": "https://5141.kstore.space/apk/NewBox_2.3.0_%E6%89%8B%E6%9C%BA%E5%8E%BB%E5%B9%BF%E7%89%88.apk",
         "icon": "https://5141.kstore.space/apk/NewBox.png",
         "version": "NowBox手机版"
       },
