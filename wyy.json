@@ -503,6 +503,478 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
+    },
+  {
+   "key": "cy_douban",
+   "name": "🐬┃豆瓣荐片",
+   "type": 3,
+   "api": "csp_Douban",
+   "group": "预告",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0
+  },
+  {
+   "key": "cy_fourkmp",
+   "name": "🐬┃4KMP",
+   "type": 3,
+   "api": "csp_FourKMP",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_mino",
+   "name": "🐬┃MiNO4K",
+   "type": 3,
+   "api": "csp_MiNO",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_gulu",
+   "name": "🐬┃咕噜4K",
+   "type": 3,
+   "api": "csp_Gulu",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hetun",
+   "name": "🐬┃河豚4K",
+   "type": 3,
+   "api": "csp_Hetun",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_mofang4k",
+   "name": "🐬┃魔方4K",
+   "type": 3,
+   "api": "csp_Mofang4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_piandi",
+   "name": "🐬┃片帝4K",
+   "type": 3,
+   "api": "csp_Piandi",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_yidong4k",
+   "name": "🐬┃移动4K",
+   "type": 3,
+   "api": "csp_Yidong4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_tiantang",
+   "name": "🐬┃天堂4K",
+   "type": 3,
+   "api": "csp_Tiantang",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_banyue4k",
+   "name": "🐬┃半月4K",
+   "type": 3,
+   "api": "csp_BanYue4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_huayi",
+   "name": "🐬┃华谊4K",
+   "type": 3,
+   "api": "csp_HuaYi4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_juzhi",
+   "name": "🐬┃橘汁4K",
+   "type": 3,
+   "api": "csp_JuZhi4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_pomo4k",
+   "name": "🐬┃Pomo4K",
+   "type": 3,
+   "api": "csp_Pomo4K",
+   "group": "4K",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_muou4k",
+   "name": "🐬┃木偶4K",
+   "type": 3,
+   "api": "csp_MuOu4K",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kypan",
+   "name": "🐬┃快映网盘",
+   "type": 3,
+   "api": "csp_KuaiYingPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_wopan",
+   "name": "🐬┃玩偶网盘",
+   "type": 3,
+   "api": "csp_WanOuPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_ogpan",
+   "name": "🐬┃欧歌网盘",
+   "type": 3,
+   "api": "csp_OuGePan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hbpan",
+   "name": "🐬┃虎斑网盘",
+   "type": 3,
+   "api": "csp_HuBanPan",
+   "group": "网盘",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_qiyou",
+   "name": "🐬┃奇优影视",
+   "type": 3,
+   "api": "csp_Qiyou",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dmxq",
+   "name": "🐬┃大米星球",
+   "type": 3,
+   "api": "csp_DaMiXingQiu",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_wasu",
+   "name": "🐬┃华影视数",
+   "type": 3,
+   "api": "csp_Huasu",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_zyt",
+   "name": "🐬┃FreeOK",
+   "type": 3,
+   "api": "csp_FreeOK影视",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "cy_xin6v",
+   "name": "🐬┃新6V磁力",
+   "type": 3,
+   "api": "csp_Xin6v",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jisuzhuiju",
+   "name": "🐬┃极速追剧",
+   "type": 3,
+   "api": "csp_JiSuZhuiJu",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+   {
+      "name":"🐬┃韩剧影视",
+      "key":"Hxq",
+      "type":3,
+      "api":"csp_HxqAmns",
+      "jar":"./jar/spider_aw.jar",
+      "searchable":1,
+      "quickSearch":1,
+      "changeable":1
+    },
+  {
+   "key": "cy_zip0",
+   "name": "🐬┃ZIP0影视",
+   "type": 3,
+   "api": "csp_Zip0",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kankanya",
+   "name": "🐬┃看看鸭",
+   "type": 3,
+   "api": "csp_KanKanYa",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_hellosht",
+   "name": "🐬┃K1影视",
+   "type": 3,
+   "api": "csp_Hellosht",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dsx",
+   "name": "🐬┃师兄影视",
+   "type": 3,
+   "api": "csp_DsxApp",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_daishu",
+   "name": "🐬┃袋鼠影视",
+   "type": 3,
+   "api": "csp_DaiShu",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_dbku",
+   "name": "🐬┃独播库",
+   "type": 3,
+   "api": "csp_Dbku",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+   {
+     "name":"🐬┃瓜子影视",
+     "key":"Guazi",
+     "type":3,
+     "api":"csp_GuaziAmns",
+     "jar":"./jar/spider_aw.jar",
+     "searchable":1,
+     "quickSearch":1,
+     "changeable":1,
+     "ext":"Guazi"
+   },
+  {
+   "key": "cy_jianpian",
+   "name": "🐬┃荐片影视",
+   "type": 3,
+   "api": "csp_JianPian",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jbd",
+   "name": "🐬┃金牌影视",
+   "type": 3,
+   "api": "csp_JBD",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kanju",
+   "name": "🐬┃看剧AI",
+   "type": 3,
+   "api": "csp_KanjuAI",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_kanjume",
+   "name": "🐬┃看剧么",
+   "type": 3,
+   "api": "csp_KanJuMe",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "cy_nongmin",
+   "name": "🐬┃农民影视",
+   "type": 3,
+   "api": "csp_NongMin",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_rebo",
+   "name": "🐬┃热播APP",
+   "type": 3,
+   "api": "csp_ReBoApp",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jumi",
+   "name": "🐬┃剧迷APP",
+   "type": 3,
+   "api": "csp_JuMiApp",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_souju",
+   "name": "🐬┃搜剧AI",
+   "type": 3,
+   "api": "csp_SouJuAI",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_tegou",
+   "name": "🐬┃特狗影视",
+   "type": 3,
+   "api": "csp_Tegou",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_xiaolu",
+   "name": "🐬┃小鹿快看",
+   "type": 3,
+   "api": "csp_XiaoLuKuaiKan",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_xpg",
+   "name": "🐬┃苹果影视",
+   "type": 3,
+   "api": "csp_Xpg",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_xinshixun",
+   "name": "🐬┃新视讯",
+   "type": 3,
+   "api": "csp_XinShiXun",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": null,
+   "group": "影视",
+   "filterable": 1
+  },
+  {
+   "key": "cy_yutang",
+   "name": "🐬┃鱼塘影视",
+   "type": 3,
+   "api": "csp_Yutang",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_jqq",
+   "name": "🐬┃剧圈圈",
+   "type": 3,
+   "api": "csp_JuQuanQuan",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "cy_ysdq",
+   "name": "🐬┃影视大全",
+   "type": 3,
+   "api": "csp_YingShiDaQuan",
+   "group": "影视",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
    {
       "key": "haihua",
@@ -895,8 +1367,8 @@
     },
    {
       "name":"📚 ┃小学教育",
-      "key":"BiliXxue","
-      type":3,
+      "key":"BiliXxue",
+      "type":3,
       "api":"csp_BiliAmns",
       "jar":"./jar/spider_aw.jar",
       "searchable":0,
