@@ -504,16 +504,6 @@
    "quickSearch": 1,
    "filterable": 1
   },
-    {
-   "key": "cy_hanjutv",
-   "name": "🍄┃初忆采集",
-   "type": 3,
-   "api": "csp_HanJuTV",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
    {
       "key": "haihua",
       "name": "🍄 ┃海豚采集",
